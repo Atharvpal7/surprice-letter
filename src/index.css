@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: 'Playfair Display', 'Poppins', serif;
+  --font-body: 'Inter', 'Nunito', sans-serif;
+  --color-baby-pink: #f8e1e8;
+  --color-blush: #f5c6d6;
+  --color-rose: #e8a0b5;
+  --color-pastel-red: #e57373;
+  --color-coral: #ffab91;
+  --color-ivory: #fff8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Inter', 'Nunito', sans-serif;
+}
